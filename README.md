@@ -50,8 +50,5 @@ miniLlama-CPP
         --export_weights.py 读取模型中的数据形成weights文件夹下的文件
         --ffn.cu
 
-
 ## 实现说明
-
-
 
